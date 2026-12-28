@@ -76,6 +76,10 @@ Las imágenes utilizadas en este proyecto proceden de [Unsplash](https://unsplas
 y se han empleado únicamente con fines educativos y de portfolio, respetando la
 licencia y las condiciones de uso de la plataforma.
 
+## Documentación del proyecto
+
+Puedes ver la descripción completa del proyecto, sus funcionalidades y tecnologías en [Asociación Argos en Carmen Alcázar Studio](https://carmenalcazarstudio.blog/proyectos/asociacion-argos/).
+
 ## Autora
 
 Proyecto realizado por **Carmen Alcázar**.
